@@ -1,0 +1,82 @@
+:root{
+  --bg:#F6F1EB; --card:#FFFDFA; --green:#445147; --terra:#C9845C; --sage:#8FA287; --text:#33392F; --muted:#6B7065; --line:#E6DDD2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.45}
+a{color:inherit}
+.wrap{max-width:480px;margin:0 auto;padding:24px 20px 40px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;color:var(--green);font-size:1.4rem;line-height:1.22;max-width:380px;margin:0 auto}
+
+/* Kopf */
+.top{display:flex;align-items:center;gap:14px}
+.portrait-sm{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--sage);flex:none}
+.logo-sm{display:block;width:178px;height:auto;margin-left:-6px}
+.tagline{font-size:.84rem;color:var(--muted)}
+.hook{font-family:Georgia,serif;color:var(--green);font-size:1.22rem;line-height:1.35;margin:20px 0 0;text-align:left;max-width:none}
+.hook-sub{font-size:.98rem;color:var(--muted);margin-top:6px}
+
+/* Rezeptwoche */
+.hero-card{margin-top:20px;background:var(--green);color:#fff;border-radius:22px;padding:22px 22px 18px}
+.hero-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hero-card h2{font-family:Georgia,serif;font-size:1.45rem;margin:0}
+.tag{background:var(--terra);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:99px;display:inline-block}
+.checks{list-style:none;margin:16px 0 20px}
+.checks li{position:relative;padding-left:28px;margin:10px 0;font-size:1rem}
+.checks li::before{content:"✓";position:absolute;left:0;top:-1px;width:20px;height:20px;border-radius:50%;background:var(--sage);color:#fff;font-size:.78rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.btn-big{display:block;text-align:center;background:var(--terra);color:#fff;font-weight:700;font-size:1.12rem;padding:16px;border-radius:14px;text-decoration:none}
+.hint{text-align:center;font-size:.8rem;opacity:.8;margin-top:10px}
+.alt-title{text-align:center;font-size:.88rem;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);opacity:.95}
+.msgr{display:flex;justify-content:center;gap:22px;margin-top:10px}
+.msgr a{display:flex;flex-direction:column;align-items:center;gap:5px;color:#fff;text-decoration:none;font-size:.7rem;opacity:.95}
+.msgr span{width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.msgr svg{width:22px;height:22px;fill:none;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.msgr svg .f{fill:var(--green);stroke:none}
+
+/* Kennst du das */
+.pains{margin-top:36px;text-align:center}
+.kicker{font-weight:700;color:var(--terra);font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.chips span{background:var(--card);border:1.5px solid var(--line);border-radius:99px;padding:6px 12px;font-size:.88rem;color:var(--green)}
+.pains-out{margin:12px auto 0;font-size:.92rem;color:var(--muted);max-width:400px}
+
+/* Karten */
+.card{margin-top:20px;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px}
+.card-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.ico{font-size:1.3rem}
+.card h2{font-family:Georgia,serif;color:var(--green);font-size:1.2rem}
+.card p{font-size:.94rem;color:var(--text)}
+.btn-line{display:block;text-align:center;margin-top:14px;border:2px solid var(--green);color:var(--green);font-weight:700;padding:11px;border-radius:12px;text-decoration:none}
+.tag-green{background:var(--sage);margin-bottom:8px}
+.phases{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.ph{flex:1;text-align:center;font-size:.8rem;font-weight:600;padding:7px 4px;border-radius:10px;white-space:nowrap}
+.ph1{background:#E3EDD9;color:#4C6340}.ph2{background:#C9DABB;color:#3A5230}.ph3{background:#F1D9C8;color:#9A5634}
+
+/* Kochbuch */
+.book{display:flex;gap:16px;align-items:center;margin-top:20px;padding:16px;background:var(--green);color:#fff;border-radius:18px;text-decoration:none}
+.book img{width:104px;height:auto;border-radius:6px;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.book-text{display:flex;flex-direction:column;gap:5px}
+.book-text strong{font-family:Georgia,serif;font-size:1.18rem;line-height:1.2}
+.book-text span{font-size:.92rem;opacity:.92}
+.stars{color:#F2C46D;font-size:.95rem!important;opacity:1!important;letter-spacing:1px}
+.stars em{font-style:normal;color:#fff;opacity:.9;letter-spacing:0;font-size:.85rem}
+.btn{align-self:flex-start;margin-top:4px;background:#fff;color:var(--green);font-weight:700;padding:7px 16px;border-radius:99px;opacity:1!important}
+.book:hover{filter:brightness(1.03)}
+
+/* Social + Fußzeile */
+.social{display:flex;justify-content:center;gap:14px;margin-top:26px}
+.social a{width:44px;height:44px;border-radius:50%;background:var(--card);border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center}
+.social svg{width:22px;height:22px;fill:none;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social svg .f{fill:var(--green);stroke:none}
+.foot{margin-top:30px;text-align:center;font-size:.8rem;color:var(--muted)}
+.foot p+p{margin-top:6px}
+
+/* Textseiten */
+.page{max-width:680px;margin:0 auto;padding:28px 20px 48px}
+.page .logo{display:block;height:auto;margin:0 0 24px;width:220px}
+.page h1{font-size:1.6rem;margin:0 0 16px;max-width:none}
+.page h2{font-family:Georgia,serif;color:var(--green);font-size:1.12rem;margin:24px 0 6px}
+.page p,.page li{margin-bottom:8px;font-size:.96rem}
+.page ul{padding-left:20px}
+.page .back{display:inline-block;margin-top:28px;color:var(--green);font-weight:600}
+.todo{background:#FFF1C9;padding:1px 4px;border-radius:3px}
